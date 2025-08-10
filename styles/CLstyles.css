@@ -1,0 +1,155 @@
+
+body {
+	font-family: Candara Light;
+	background-color: #d9b38c;
+	margin: 0;
+	padding: 20px;
+}
+
+h1 {
+	text-align: center;
+	color: #343a40;
+	margin-bottom: 30px;
+	font-family: Candara Light;
+}
+
+.cookie-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+	gap: 50px;
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 8 px;
+	
+}
+
+.cookie-item {
+	background-color: #ffffff;
+	border: 1px solid #ddd;
+	border-radius: 10px;
+	overflow: hidden;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+	transition: transform 0.2s ease;
+}
+
+.cookie-item:hover {
+	transform: scale(1.05);
+}
+
+.cookie-item img {
+	width: 100%;
+	height: 250px;
+	object-fit: cover;
+}
+
+.cookie-details {
+	padding: 15px;
+	text-align: left;
+	font-family:Candara Light;
+}
+
+.cookie-details h2 {
+	font-size: 1.5em;
+	margin: 0;
+	color: #343a40;
+	font-family:Candara Light;
+	
+}
+
+.cookie-details h3 {
+	color: grey;
+	font-size: 10pt;
+	font-family:Candara Light;	
+}
+
+.cookie-details h4 {
+	color: grey;
+	font-size: 15pt;
+	font-family:Candara Light;
+}
+
+.cookie-details p {
+	color: #6c757d;
+	margin: 10px 0;
+	font-family:Candara Light;
+}
+
+p {
+	color: black;
+	margin: 10px 0;
+	font-family:Candara Light;
+	font-size: 20pt;
+}
+
+.cookie-details .price {
+	font-size: 15pt;
+	color: grey;
+	margin-bottom: 15px;
+}
+
+.cookie-details a, .cookie-details .button {
+	text-decoration: none;
+	color: #ffffff;
+	background-color: #007bff;
+	padding: 10px 20px;
+	border-radius: 5px;
+	display: inline-block;
+	transition: background-color 0.2s ease;
+}
+
+a.button, .cookie-details .button{
+	border: none;
+	outline: 0;
+	display: inline-block;
+	padding: 8px;
+	color: white;
+	background-color: #dcbba3;
+	text-align: center;
+	cursor: pointer;
+	width: auto;
+}
+
+.cookie-details a:hover, .cookie-details .button:hover {
+	background-color: #945e38;
+}
+
+.cookie-details .button {
+	font-size: 16px;
+	font-family:Candara Light;
+}
+
+
+@media (max-width: 768px) {
+    .cookie-grid {
+        grid-template-columns: 1fr; 
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    p {
+        font-size: 18pt;
+    }
+
+    .cookie-item img {
+        height: 200px; 
+    }
+    
+    .cookie-details h2 {
+        font-size: 1.2em;
+    }
+
+    .cookie-details h4 {
+        font-size: 13pt;
+    }
+
+    .cookie-details .price {
+        font-size: 13pt;
+    }
+
+    .cookie-details a, .cookie-details .button {
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+}

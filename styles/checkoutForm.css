@@ -1,0 +1,355 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #d9b38c;
+    font-family: calibri;
+}
+
+.container {
+    width: 85%;
+    margin: 15px auto;
+    text-align: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.paymentContainer {
+    border-right: 2px solid lightgrey;
+    box-sizing: border-box;
+    padding: 15px 35px;
+}
+
+.productContainer {
+    box-sizing: border-box;
+    padding: 15px 35px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+input[type="text"],
+input[type="tel"] {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid lightgrey;
+    margin-bottom: 10px;
+}
+
+input[type="submit"] {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: none;
+    color: rgb(255, 255, 255);
+    background-color: rgb(181, 135, 114);
+    transition: background-color 0.2s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #945e38;
+}
+
+h2, label {
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: grey;
+}
+
+.error {
+    text-align: left;
+    margin-bottom: 10px;
+    color: red;
+}
+
+.paymentContainer {
+	
+	border-right: 2px solid lightgrey;
+	box-sizing: border-box;
+	padding: 15px 35px;
+}
+
+form {
+	width: 100%;
+}
+
+input[type="text"],
+input[type="tel"] {
+    width: 100%;
+    box-sizing: border-box; /* Ensures padding and borders are included in the width */
+	padding: 15px;
+	border-radius: 10px;
+	border: 2px solid lightgrey;
+}
+
+input[type="submit"]{
+    width: 100%;
+    box-sizing: border-box; /* Ensures padding and borders are included in the width */
+	padding: 15px;
+	margin-top: 10px;
+	margin-bottom: 10px;
+	border-radius: 5px;
+	border: none;
+	color: rgb(255, 255, 255);
+	background-color: rgb(181, 135, 114);
+	text-decoration: none;
+	transition: background-color 0.2s ease;
+}
+
+input[type="submit"]:hover{
+	background-color: #945e38;
+}
+
+
+h2, label{
+	text-align: left;
+}
+
+label{
+	text-align: left;
+    display: block; /* Ensures the label takes up the full width */
+	margin-bottom: 5px;
+	color: grey;
+}
+
+.contactFormArea div{
+	display: flex;
+	flex-direction: column;
+}
+
+.productContainer {
+	box-sizing: border-box;
+	padding: 15px 35px;
+	height: 100vh;
+	overflow-x: hidden;
+	overflow-y: auto;
+	position: sticky;
+	top: 0;
+}
+
+ul {
+	list-style-type: none;
+	padding: 0;
+}
+
+li {
+	margin-bottom: 10px;
+}
+
+.paymentProductList .cartListItemBox {
+	display: flex;
+	justify-content: space-between;
+	padding: 0 15px;
+	box-sizing: border-box;
+	width: 100%;
+}
+
+.cartListItemBoxLeft {
+	display: flex;
+	flex-direction: row;
+	text-align: left;
+	position: relative;
+	width: 100%;
+}
+
+.cartListItemBoxLeft:nth-child(1){
+	align-items: center;
+	position: relative;
+}
+
+
+.cartListItemBoxRight span {
+	background-color: rgba(150, 100, 100, 0.8);
+	border-radius: 50%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	color: white;
+	line-height: 25px;
+	width: 25px;
+	height: 25px;
+}
+
+.cartListItemBoxRight {
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	positiion: relative;
+	text-align: center;
+	gap: 10px;
+}
+
+.error {
+	text-align: left;
+	margin-bottom: 10px;
+	color: red;
+}
+
+.paymentTotal{
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	box-sizing: border-box;
+	width: 100%;
+}
+
+.paymentMessage {
+	color: green;
+	text-align: left;
+}
+
+/* Responsive layout for screens smaller than 768px */
+@media screen and (max-width: 768px) {
+  
+   .container {
+        display: block;
+        width: 95%; 
+    }
+
+.paymentContainer {
+	
+	border-right: 2px solid lightgrey;
+	box-sizing: border-box;
+	padding: 15px 35px;
+}
+
+form {
+	width: 100%;
+}
+
+input[type="text"],
+input[type="tel"] {
+    width: 100%;
+    box-sizing: border-box; /* Ensures padding and borders are included in the width */
+	padding: 15px;
+	border-radius: 10px;
+	border: 2px solid lightgrey;
+}
+
+input[type="submit"]{
+    width: 100%;
+    box-sizing: border-box; /* Ensures padding and borders are included in the width */
+	padding: 15px;
+	margin-top: 10px;
+	margin-bottom: 10px;
+	border-radius: 5px;
+	border: none;
+	color: rgb(255, 255, 255);
+	background-color: rgb(181, 135, 114);
+	text-decoration: none;
+	transition: background-color 0.2s ease;
+}
+
+input[type="submit"]:hover{
+	background-color: #945e38;
+}
+
+
+h2, label{
+	text-align: left;
+}
+
+label{
+	text-align: left;
+    display: block; /* Ensures the label takes up the full width */
+	margin-bottom: 5px;
+	color: grey;
+}
+
+.contactFormArea div{
+	display: flex;
+	flex-direction: column;
+}
+
+.productContainer {
+	box-sizing: border-box;
+	padding: 15px 35px;
+	height: 100vh;
+	overflow-x: hidden;
+	overflow-y: auto;
+	position: sticky;
+	top: 0;
+}
+
+ul {
+	list-style-type: none;
+	padding: 0;
+}
+
+li {
+	margin-bottom: 10px;
+}
+
+.paymentProductList .cartListItemBox {
+	display: flex;
+	justify-content: space-between;
+	padding: 0 15px;
+	box-sizing: border-box;
+	width: 100%;
+}
+
+.cartListItemBoxLeft {
+	display: flex;
+	flex-direction: row;
+	text-align: left;
+	position: relative;
+	width: 100%;
+}
+
+.cartListItemBoxLeft:nth-child(1){
+	align-items: center;
+	position: relative;
+}
+
+
+.cartListItemBoxRight span {
+	background-color: rgba(150, 100, 100, 0.8);
+	border-radius: 50%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	color: white;
+	line-height: 25px;
+	width: 25px;
+	height: 25px;
+}
+
+.cartListItemBoxRight {
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	positiion: relative;
+	text-align: center;
+	gap: 10px;
+}
+
+.error {
+	text-align: left;
+	margin-bottom: 10px;
+	color: red;
+}
+
+.paymentTotal{
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	box-sizing: border-box;
+	width: 100%;
+}
+
+.paymentMessage {
+	color: green;
+	text-align: left;
+}
+}

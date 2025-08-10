@@ -1,0 +1,444 @@
+.logo img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    max-width: 400px; /* Limit the maximum width of the logo */
+    width: 100%;
+    height: auto;
+    justify-content:left;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    box-sizing :border-box;
+    font-weight: 500;
+
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-color: #d9b38c;
+	letter-spacing: none;
+}
+
+
+header {
+    width :100%;
+    height :20vh;
+    background-color: rgb(252, 231, 220);
+    box-shadow:2px 4px 10px 2px rgba(0,0,0,0.75);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding : 0 100px;
+    position: relative;
+    
+}
+
+h2{
+    color: rgb(144, 27, 27);
+    font-family: 'Cherry Bomb One';
+    font-size: 40px;
+}
+
+h4{
+    color: rgb(144, 27, 27);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 900;
+    
+}
+
+.second-Sec p1{
+    font-size: 25px;
+    color: rgb(0, 0, 0);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    
+}
+
+.alert {
+    font-family:monospace;
+    background-color: rgb(219, 29, 29);
+    color: white;
+    text-align: center;
+    font-size: 2vh;
+    letter-spacing: none;
+    height: 4em;
+
+}
+
+.alert .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 20px;
+}
+
+.logo{
+    margin-top: 2vh;
+    height: 50vh;
+    width : auto;
+    color : rgb(0, 0, 0);
+
+}
+
+.hamburger{
+    display :none;
+    margin-right: 20px;
+    
+}
+
+
+.nav-bar ul{
+    
+    display :flex;
+    justify-content: center;
+}
+
+.nav-bar ul li a{
+    font-family:'Times New Roman', Times, serif;
+    font-weight: bold;
+    color :rgb(102, 26, 26);
+    font-size: 2.4vh;
+    padding: 10px 15px;
+    border-radius: 50px;
+    margin : 10px;
+    letter-spacing: none;
+
+}
+.nav-bar.active ul li a {
+    font-size: 3vh;
+}
+
+.nav-bar ul li a:hover { 
+    color: rgb(255, 88, 88);
+    background-color:rgb(252, 231, 220);;
+}
+
+.nav-bar ul li a.active{
+    
+    color:black;
+    background-color: rgb(199, 159, 159);
+}
+
+header .profileIcon, header .shoppingIcon{
+	position: relative;
+}
+
+
+header .shoppingIcon:hover, header .profileIcon:hover{
+	background-color: rgba(50, 50, 50, 0.3);
+	border-radius: 50%;
+	position: relative; 
+	transform: scale(1.2);
+    transition: transform 0.3s ease, background-color 0.3s ease; 
+}
+
+header .logoIcon img{
+	width: 200px;
+}
+
+header .shoppingIcon span{
+	background-color: red;
+	border-radius: 50%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	color: white;
+	position: absolute;
+	top: -10px;
+	left: 60%;
+	width: 25px;
+	height: 25px;
+}
+
+.nav_links{
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: flex;
+}
+
+.nav_links li{
+	display: inline-block;
+	padding: 0 10px;
+}
+
+#cookie-discover-section{
+    padding: 5px;
+    margin: 10px auto;
+    position: relative;
+    width: auto;
+    height: 65vh;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: rgb(102, 26, 26);
+    overflow: hidden;
+}
+
+.hero-container {
+    z-index: 10;
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+#cookie-discover-section img {
+    position: absolute; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    max-width: 100%; 
+    max-height: 100%; 
+    object-fit: cover; 
+    z-index: 1;
+}
+
+
+.hero-content {
+    top: 10%;
+    z-index: 10; 
+    font-family: 'Times New Roman', Times, serif;
+    color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    position: relative;
+    width: 100%; 
+    text-align: center; 
+}
+
+
+.hero-content h3 {
+    margin-top: 7.5vw;
+    font-size: 3em;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.hero-content p {
+    margin-top :20px;
+    font-size: 15px;
+    margin-bottom: 20px;
+    
+}
+
+
+a {
+    text-decoration: none;
+    display: inline-block;
+    padding: 8px 16px;
+}
+  
+a:hover {
+    color: black;
+}
+  
+.previous, .next {
+    z-index: 10;
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    padding: 16px;
+    margin-top: -22px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.6s ease;
+    border-radius: 50%;
+    user-select: none;
+    background-color: rgb(199, 159, 159);
+}
+
+.previous {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+.row-images {
+    padding: 40px;
+    width: 100%;
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    justify-content: center;
+    text-align: center;
+}
+
+.column {
+    background-color: rgb(252, 231, 220);
+    min-height: 300px;
+    min-width: 200px;
+    padding: 10px; 
+    border-radius: 8px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column; 
+    justify-content: flex-start;
+    align-items: center;
+    text-align: center;
+    font-size: 0.8rem;
+}
+.column p{
+
+    font-family:"Gill Sans", sans-serif;
+    color:black;
+}
+
+.column img {
+    max-width: 50%; 
+    height: auto; 
+}
+
+/*About Us Iin Home Page*/
+.about-us-section{
+    color: rgb(102, 26, 26);
+    padding :10px;
+    margin: auto;
+}
+
+.about-us-section h3{
+    font-size:3em;
+    color:rgb(102, 26, 26);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.about-us-section p{
+    font-family: fantasy;
+    font-size: 18px;
+    color: black;
+    text-align: center;
+}
+
+
+.read-more-button {
+    margin-top: 2%;
+    background-color:  rgb(102, 26, 26);
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.read-more-button:hover {
+    background-color:  rgb(199, 159, 159);
+}
+
+/*FOOTER STYLING */
+
+/*RESPONSIVE STYLING*/
+
+@media only screen and (max-width :1320px){
+
+    header {
+        padding : 0 50px;
+    }
+}
+
+@media only screen and (max-width:1100px){
+    header {
+        padding : 0 30px;
+    }
+    
+}
+@media only screen and (max-width:768px){
+    header{
+        padding : 10px 30px;
+        letter-spacing: normal;
+        position: relative;
+        justify-content: space-between; 
+    }
+    .hamburger{
+        display: block;
+        cursor: pointer;  
+        margin: 1px; 
+        position: absolute; 
+        left: 3%; 
+        top: 50%; 
+        transform: translateY(-55%); 
+    }
+
+    .hamburger .line{
+        width: 30px;
+        height: 5px;
+        background: rgb(102, 26, 26);
+        margin: 6px 0;
+        margin-right: auto; 
+    }
+   
+    .nav-bar{
+        height: 0;
+        position: absolute;
+        top: 20vh; 
+        left:0;
+        right: 0;
+        width: 100vw;
+        background: rgb(111, 51, 51);
+        transition: 0.2s;
+        overflow: hidden;
+        z-index: 1000;
+    }
+
+    .nav-bar.active{
+        height:650px;
+      
+    }
+
+    .nav-bar ul{
+        display: block;
+        width: fit-content;
+        margin: 80px auto 0 auto;
+        text-align:center;
+        transition: 0.3s ease-in-out;
+        opacity: 0;
+
+    }
+
+    .nav-bar.active ul {
+        opacity: 1;
+        
+    }
+    .nav-bar.active ul li{
+        opacity: 1;
+        margin: 25px;
+        
+    }
+    .nav-bar ul li a {
+        margin-bottom: 12px;
+        color: white;
+        
+    }
+
+    .column {
+        min-height: 100px; /* Reduce height for smaller screens */
+        padding: 5px; /* Further reduced padding */
+    }
+
+    .column img {
+        max-width: 45%; /* Ensure images fit well on smaller screens */
+    }
+
+    .row-images {
+        grid-template-columns: 1fr; /* Stack columns vertically on small screens */
+    }
+}

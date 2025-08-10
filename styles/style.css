@@ -1,0 +1,253 @@
+body{
+
+	margin: 0;
+	padding: 0;
+}
+
+.container{
+	margin: auto;
+	transition: 0.5s;
+	position: relative;
+}
+
+header{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 20px 5%;
+	background-color: #ECE5D3;
+}
+
+header .shoppingIcon{
+	position: relative;
+}
+
+
+header .shoppingIcon img{
+	width: 30px;
+}
+
+header .shoppingIcon:hover{
+	background-color: rgba(50, 50, 50, 0.3);
+	border-radius: 50%;
+	position: relative; /* Keep it relative to avoid overlapping */
+	transform: scale(1.2); /* Scale the icon to create a padding effect */
+    transition: transform 0.3s ease, background-color 0.3s ease; /* Smooth transition */
+}
+
+header .logoIcon img{
+	width: 200px;
+}
+
+header .shoppingIcon span{
+	background-color: red;
+	border-radius: 50%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	color: white;
+	position: absolute;
+	top: -10px;
+	left: 60%;
+	width: 25px;
+	height: 25px;
+}
+
+.nav_links{
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: flex;
+}
+
+.nav_links li{
+	display: inline-block;
+	padding: 0 10px;
+}
+	
+.cart{
+	position: fixed;
+	top: 0;
+	left: 100%;
+	width: 400px;
+	background-color: #E3E7E8;
+	height: 100vh;
+	transition: 0.5s;
+	display: flex;
+	flex-direction: column;
+	overflow-x: hidden;
+	overflow-y: auto;
+}
+
+.cartHeader{
+	display: flex;
+	flex-direction: row;
+	position: fixed;
+	background-color: #E3E7E8;
+	width: 100%;
+	padding: 10px 15px; 
+	border-bottom: 1px solid light-gray;
+}
+
+.cart .cartHeader img{
+	width: 30px;
+	margin: 0;
+	padding: 0;	
+}
+
+.cart .cartHeader span{
+	color: rgb(40, 0, 0);
+	font-size: 25px;
+	margin: 0;
+	padding: 0 230px 0 5px;
+	align-items: center;
+	justify-content: center;
+	flex-direction: flex-end;
+}
+
+.cart .cartOperations{
+	display: flexbox;
+	bottom: 0;
+	position: fixed;
+	border-top: 1px solid lightgray;
+	text-align: center;
+	background-color: #E3E7E8;
+	flex-direction: column;
+	font-family: Candara Light;
+	
+}
+
+.cart .cartOperations .total{
+	justify-content: center;
+	align-items: center;
+	margin-bottom: 15px;
+	border: none;
+	line-height: 45px;
+	text-decoration: none;
+}
+
+.showTotalPrice{
+	font-size: 20px;
+	padding: 2.5px 0;
+	font-weight: 600;
+	color: grey;
+}
+
+.cart .cartOperations button{
+	width: 360px;
+	height: 42px;
+	color: rgb(255, 255, 255);
+	background-color: rgb(181, 135, 114);
+	justify-content: center;
+	align-items: center;
+	margin-bottom: 15px;
+	font-size: 16px;
+	border: none;
+	line-height: 42px;
+	text-decoration: none;
+	transition: background-color 0.2s ease;
+	border-radius: 5px;
+	font-family:Candara Light;
+}
+
+
+.cart .cartOperations button:hover{
+	color: rgb(255, 255, 255);
+	background-color: #945e38;;
+}
+
+.cart .cartOperations a{
+	text-decoration: none;
+	padding: 0;
+}
+
+.active .cart{
+	left: calc(100% - 400px);
+}
+
+.cartListBox {
+	width: 100%;
+	padding: 20px 15px 165px 15px;
+	font-family:Candara Light;
+}
+
+.cartList {
+	list-style-type: none;
+}
+
+.cartList a{
+	padding: 0;
+}
+
+.cartListEmptyMessage{
+	color: gray;
+	font-size: 20px;
+}
+
+.cartListItemBox img{
+	display: flex;
+	width: 70px;
+}
+
+.cartListItemBox:nth-child(1){
+	display: flex;
+	align-items: center;
+	padding: 0 0 0 10px;
+	margin: 0;	
+}
+
+.cartListItemDetails{
+	padding: 10px;
+	width: 53%;
+	font-size: 14px;
+}
+
+.cartListItemDetails > * {
+    margin-bottom: 2px;
+	color: black;
+}
+
+
+.cartListItemName{
+	font-size: 15px;
+	margin-bottom: 8px;
+	font-weight: 600;
+}
+
+.cartListItemBox{
+	display: flex;
+	flex-direction: row;
+	background-color: white;
+	margin: 15px;
+	box-sizing: border-box;
+	border-radius: 10px;
+	transition: background-color 0.2s ease;
+	color: black;
+	width: 93%;
+}
+
+.cartListItemBox:hover{
+	background-color: #f1f1f1;
+}
+
+.cartListItemBox .changeQtyOperations{
+	display: flex;
+	flex-direction: row;
+	border-radius: 10px;
+}
+
+button {
+	border: none;
+}
+
+.delete button{
+	background: none;
+    padding: 0; /* Remove padding */
+    margin: 0; /* Remove margin */
+    cursor: pointer; /* Add a pointer cursor for better UX */
+}
+
+.delete img{
+	width: 20px;
+	vertical-align: middle; /* Ensure the image aligns well within the button */
+}
